@@ -1,0 +1,70 @@
+{
+  "seed": 42,
+  "data": {
+    "metadata": "eda_outputs\\metadata_clean.csv",
+    "split_sizes": {
+      "train": 8522,
+      "val": 1722,
+      "test": 2597
+    },
+    "excluded_from_train": "빈 이미지 1장 (eda_outputs/excluded_images.csv)"
+  },
+  "input": {
+    "size": 224,
+    "resize": "비율 유지 + 가장자리 평균색 Padding (ResizePadEdge)"
+  },
+  "augmentation_train_only": [
+    "RandomHorizontalFlip(p=0.5)",
+    "ColorJitter(brightness=0.1, contrast=0.1)"
+  ],
+  "normalization": {
+    "scratch": {
+      "mean": [
+        0.5751,
+        0.5262,
+        0.5232
+      ],
+      "std": [
+        0.3534,
+        0.3472,
+        0.3405
+      ]
+    },
+    "transfer": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "dataloader": {
+    "batch_size": 64,
+    "num_workers": 4,
+    "shuffle_train": true
+  },
+  "metrics": {
+    "primary": "macro_f1",
+    "others": [
+      "accuracy",
+      "per_class_precision_recall_f1",
+      "confusion_matrix"
+    ]
+  },
+  "model_selection": "Val 기준, Test는 최종 모델 선정 후 1회만 평가",
+  "environment": {
+    "python": "3.14.4",
+    "os": "Windows-11-10.0.26200-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "cuda_version": "12.8"
+  }
+}
