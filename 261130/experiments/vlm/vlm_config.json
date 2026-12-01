@@ -1,0 +1,142 @@
+{
+  "model": "gpt-6-luna",
+  "api": "OpenAI Responses API, Structured Outputs(JSON schema)",
+  "target_selection": "Transfer T1의 Val 예측 기준, 실제 클래스별 오분류 최대 8장(주요 혼동 조합·두 모델 모두 오답·확신도 순) + 클래스별 정답 2장",
+  "n_images": 49,
+  "stages": {
+    "blind": "당신은 패션 상품 이미지를 분석하는 전문가입니다.\n이 이미지는 이커머스 상품 사진에서 검출 모델로 옷 부분을 잘라낸 것이라, 일부만 보이거나 사람이 입은 사진일 수 있습니다.\n분류 클래스(5개)와 정의:\n- dress: 원피스: 상의와 하의가 하나로 이어진 한 벌 옷\n- jacket: 재킷: 상의 위에 걸쳐 입는 외투류 (블레이저, 조끼, 패딩, 데님·가죽 재킷 등)\n- pants: 바지: 다리가 둘로 나뉘는 하의 (와이드·팔라초 바지, 레깅스 포함)\n- skirt: 스커트: 다리가 나뉘지 않는 하의\n- top: 상의: 상반신만 덮는 옷 (블라우스, 셔츠, 티셔츠, 민소매 등)\n이미지에서 실제로 보이는 것만 근거로 답하고, 보이지 않아 판단하기 어려운 것은 추측하지 말고 '판단 어려움'이라고 쓰세요.\n모든 서술은 한국어로 짧고 구체적으로 쓰세요.\n\n이 이미지의 옷이 5개 클래스 중 무엇인지 판단하고, 이미지의 촬영 조건을 기록하세요.",
+    "informed_template": "당신은 패션 상품 이미지를 분석하는 전문가입니다.\n이 이미지는 이커머스 상품 사진에서 검출 모델로 옷 부분을 잘라낸 것이라, 일부만 보이거나 사람이 입은 사진일 수 있습니다.\n분류 클래스(5개)와 정의:\n- dress: 원피스: 상의와 하의가 하나로 이어진 한 벌 옷\n- jacket: 재킷: 상의 위에 걸쳐 입는 외투류 (블레이저, 조끼, 패딩, 데님·가죽 재킷 등)\n- pants: 바지: 다리가 둘로 나뉘는 하의 (와이드·팔라초 바지, 레깅스 포함)\n- skirt: 스커트: 다리가 나뉘지 않는 하의\n- top: 상의: 상반신만 덮는 옷 (블라우스, 셔츠, 티셔츠, 민소매 등)\n이미지에서 실제로 보이는 것만 근거로 답하고, 보이지 않아 판단하기 어려운 것은 추측하지 말고 '판단 어려움'이라고 쓰세요.\n모든 서술은 한국어로 짧고 구체적으로 쓰세요.\n\n이 이미지의 실제 라벨(정답)은 'dress' (세부 유형: prom_and_formal_dresses)이고,\n이미지 분류 모델(ResNet18)은 'jacket'로 예측했습니다 (확신도 100%). 모델이 틀렸습니다.\n모델이 왜 그렇게 예측했을지, 이미지에서 보이는 특징을 근거로 분석하세요.\n실제 라벨이 이미지와 맞지 않아 보이면 솔직하게 'label_questionable'로 표시하세요."
+  },
+  "blind_schema": {
+    "type": "object",
+    "properties": {
+      "vlm_class": {
+        "type": "string",
+        "enum": [
+          "dress",
+          "jacket",
+          "pants",
+          "skirt",
+          "top",
+          "uncertain"
+        ],
+        "description": "5개 클래스 중 판단. 확신할 수 없으면 uncertain"
+      },
+      "vlm_confidence": {
+        "type": "string",
+        "enum": [
+          "high",
+          "medium",
+          "low"
+        ]
+      },
+      "visible_evidence": {
+        "type": "string",
+        "description": "판단 근거가 된 보이는 특징 (1~2문장)"
+      },
+      "view": {
+        "type": "string",
+        "enum": [
+          "front",
+          "back",
+          "side",
+          "closeup_partial",
+          "flat_or_hanger",
+          "other"
+        ],
+        "description": "촬영 각도: 앞, 뒤, 옆, 일부 확대, 바닥·옷걸이, 기타"
+      },
+      "worn_by_person": {
+        "type": "boolean",
+        "description": "사람이 입은 사진인가"
+      },
+      "crop_issue": {
+        "type": "string",
+        "enum": [
+          "none",
+          "partial_garment",
+          "other_garment_dominant"
+        ],
+        "description": "잘림 문제: 없음 / 옷 일부만 보임 / 다른 옷이 더 크게 보임"
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "white_plain",
+          "plain_color",
+          "scene"
+        ]
+      }
+    },
+    "required": [
+      "vlm_class",
+      "vlm_confidence",
+      "visible_evidence",
+      "view",
+      "worn_by_person",
+      "crop_issue",
+      "background"
+    ],
+    "additionalProperties": false
+  },
+  "informed_schema": {
+    "type": "object",
+    "properties": {
+      "key_features": {
+        "type": "string",
+        "description": "이미지의 주요 시각적 특징 (형태, 길이, 여밈, 소매, 소재·무늬 등)"
+      },
+      "distinguishing_features": {
+        "type": "string",
+        "description": "정답 클래스와 예측 클래스를 가르는 특징이 이미지에 보이는지"
+      },
+      "possible_error_factors": {
+        "type": "string",
+        "description": "모델의 예측에 영향을 줬을 가능성이 있는 이미지 요인 (틀린 경우), 맞힌 경우는 '해당 없음'"
+      },
+      "error_factor_tags": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "back_view",
+            "partial_crop",
+            "layered_outfit",
+            "ambiguous_garment",
+            "silhouette_similar",
+            "long_length",
+            "wide_leg",
+            "pattern_texture",
+            "low_contrast",
+            "low_resolution",
+            "label_questionable",
+            "none",
+            "other"
+          ]
+        },
+        "description": "가능한 오류 요인 태그 (여러 개 가능, 맞힌 경우 none)"
+      },
+      "label_plausibility": {
+        "type": "string",
+        "enum": [
+          "label_clearly_correct",
+          "ambiguous",
+          "label_questionable"
+        ]
+      },
+      "to_check": {
+        "type": "string",
+        "description": "추가로 확인하면 좋을 사항 / 이미지만으로 판단하기 어려운 점"
+      }
+    },
+    "required": [
+      "key_features",
+      "distinguishing_features",
+      "possible_error_factors",
+      "error_factor_tags",
+      "label_plausibility",
+      "to_check"
+    ],
+    "additionalProperties": false
+  }
+}

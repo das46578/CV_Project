@@ -1,0 +1,13 @@
+{
+  "best_run": "improve_I3_partial_view_weak",
+  "model_type": "resnet18",
+  "runs": [
+    "improve_I3_partial_view_weak"
+  ],
+  "val_macro_f1": 0.9475023963994961,
+  "reason": "I12 차이 없음, 앙상블 +0.0021 → 규칙 미충족, I3 유지",
+  "use_tta": false,
+  "seed_noise": 0.0052,
+  "decided_in": "08_improvement3",
+  "selected_by": "시드 2개 평균 기준 사전 규칙 (08 노트북 맨 위)"
+}
