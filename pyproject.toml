@@ -1,0 +1,31 @@
+[project]
+name = "cv-project-v2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "imagehash>=4.3.2",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.62.2",
+    "opencv-python>=5.1.0.95",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "torch==2.10.0",
+    "torchvision==0.25.0",
+    "tqdm>=4.70.1",
+]
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+[tool.uv.sources]
+torch = { index = "pytorch" }
+torchvision = { index = "pytorch" }
