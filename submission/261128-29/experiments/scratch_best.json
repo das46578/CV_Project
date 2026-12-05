@@ -1,0 +1,5 @@
+{
+  "best_run": "scratch_S2_cosine",
+  "val_macro_f1": 0.8931800177241536,
+  "selected_by": "val_macro_f1"
+}
