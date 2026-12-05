@@ -1,0 +1,24 @@
+{
+  "train_mean": [
+    0.5751,
+    0.5262,
+    0.5232
+  ],
+  "train_std": [
+    0.3534,
+    0.3472,
+    0.3405
+  ],
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "padding_fill": "edge_mean",
+  "input_size": 224
+}
