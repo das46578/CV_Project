@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+
+# Dataset (재배포 불가, 용량 큼)
+fashion_dataset/
+fashion_dataset.zip
+
+# Model weights
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
