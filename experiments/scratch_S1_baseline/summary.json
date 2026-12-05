@@ -1,0 +1,33 @@
+{
+  "run": "scratch_S1_baseline",
+  "config": {
+    "model": "resnet18_scratch",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler": null,
+    "epochs": 30,
+    "early_stopping_patience": 7,
+    "batch_size": 64,
+    "input_size": 224,
+    "seed": 42
+  },
+  "best_epoch": 15,
+  "best_val_macro_f1": 0.8565001190805809,
+  "best_val_acc": 0.8577235772357723,
+  "epochs_run": 22,
+  "total_time_sec": 541.3238568305969,
+  "mean_epoch_time_sec": 24.54972621527585,
+  "total_params": 11179077,
+  "trainable_params": 11179077,
+  "environment": {
+    "python": "3.14.4",
+    "os": "Windows-11-10.0.26200-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "cuda_version": "12.8"
+  }
+}

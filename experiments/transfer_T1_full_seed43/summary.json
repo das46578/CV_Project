@@ -1,0 +1,36 @@
+{
+  "run": "transfer_T1_full_seed43",
+  "config": {
+    "model": "resnet18_transfer",
+    "pretrained_weights": "ResNet18_Weights.IMAGENET1K_V1",
+    "strategy": "full",
+    "optimizer": "adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "cosine",
+    "epochs": 15,
+    "early_stopping_patience": 5,
+    "batch_size": 64,
+    "input_size": 224,
+    "seed": 43,
+    "tuning_change": "seed 43 (변동 확인용)"
+  },
+  "best_epoch": 4,
+  "best_val_macro_f1": 0.9411014829441952,
+  "best_val_acc": 0.9413472706155633,
+  "epochs_run": 9,
+  "total_time_sec": 215.2433500289917,
+  "mean_epoch_time_sec": 23.895053545633953,
+  "total_params": 11179077,
+  "trainable_params": 11179077,
+  "environment": {
+    "python": "3.14.4",
+    "os": "Windows-11-10.0.26200-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "cuda_version": "12.8"
+  }
+}

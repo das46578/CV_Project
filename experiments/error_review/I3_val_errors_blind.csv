@@ -1,0 +1,91 @@
+﻿no,image_id,image_path,my_class,sure,note
+1,fashion_72f243cf71667b9410aeca1d,images/val/fashion_72f243cf71667b9410aeca1d.jpg,top,애매,"여러 벌 보임(회색 이너, 청반바지)"
+2,fashion_462a68ee8905ac702e0cfe1d,images/val/fashion_462a68ee8905ac702e0cfe1d.jpg,top,애매,뒷모습만 보임
+3,fashion_9fc4b887bd53dad1fd5703da,images/val/fashion_9fc4b887bd53dad1fd5703da.jpg,jacket,애매,뒷모습만 보임
+4,fashion_d01bc8f31650b6ba27706bbc,images/val/fashion_d01bc8f31650b6ba27706bbc.jpg,jacket,애매,"여러 벌 보임(흰색 브라탑, 검정 하의)"
+5,fashion_01a868202532e642dbf278db,images/val/fashion_01a868202532e642dbf278db.jpg,dress,확실,
+6,fashion_48d97eece2fd74b5db72c09d,images/val/fashion_48d97eece2fd74b5db72c09d.jpg,top,애매,
+7,fashion_67bd4a705206e70b12b51195,images/val/fashion_67bd4a705206e70b12b51195.jpg,dress,확실,
+8,fashion_c173c42e8617e98502647d21,images/val/fashion_c173c42e8617e98502647d21.jpg,jacket,애매,블라우스와 헷갈림
+9,fashion_1f39f6d5b72e2594063a08b2,images/val/fashion_1f39f6d5b72e2594063a08b2.jpg,판단 불가,,사진이 어두워 판단 불가
+10,fashion_7f1963ae604c66e7bf963d12,images/val/fashion_7f1963ae604c66e7bf963d12.jpg,판단 불가,,원단 확대로 판단 불가
+11,fashion_ecdb531bfcf4dee55474dce7,images/val/fashion_ecdb531bfcf4dee55474dce7.jpg,top,애매,뒷모습만 보임
+12,fashion_5c137bac50550c139475731d,images/val/fashion_5c137bac50550c139475731d.jpg,top,애매,여러 벌 보임(검정 하의)
+13,fashion_a7f878bd7dfbda19bf792978,images/val/fashion_a7f878bd7dfbda19bf792978.jpg,skirt,확실,
+14,fashion_f5adcd3bc680e6f0eaf80a4f,images/val/fashion_f5adcd3bc680e6f0eaf80a4f.jpg,dress,애매,
+15,fashion_25acc3ff9697070acb831ae2,images/val/fashion_25acc3ff9697070acb831ae2.jpg,dress,확실,7번 사진과 동일
+16,fashion_0eeb5c14406a897c724d26e5,images/val/fashion_0eeb5c14406a897c724d26e5.jpg,jacket,애매,뒷모습만 보임
+17,fashion_38f24de2012d088eb7cf9b9c,images/val/fashion_38f24de2012d088eb7cf9b9c.jpg,jacket,확실,
+18,fashion_4b1350e49857ea6e67df85f1,images/val/fashion_4b1350e49857ea6e67df85f1.jpg,판단 불가,,원단 확대로 판단 불가
+19,fashion_9423fcd33fb2d286286aae5d,images/val/fashion_9423fcd33fb2d286286aae5d.jpg,top,애매,"뒷모습만 보임, 8번 사진과 동일"
+20,fashion_bdf6f06bd046b557016373d2,images/val/fashion_bdf6f06bd046b557016373d2.jpg,top,확실,여러 벌 보임(스카프)
+21,fashion_d392bd971a70161ad20d20f3,images/val/fashion_d392bd971a70161ad20d20f3.jpg,top,확실,
+22,fashion_ce5f4e24fa15ad49b999ad09,images/val/fashion_ce5f4e24fa15ad49b999ad09.jpg,top,확실,여러 벌 보임(세트 하의)
+23,fashion_d89af7bb9b694c561208feb2,images/val/fashion_d89af7bb9b694c561208feb2.jpg,dress,확실,
+24,fashion_4d2298a6e409a29a57206bf6,images/val/fashion_4d2298a6e409a29a57206bf6.jpg,판단 불가,,원단 확대로 판단 불가
+25,fashion_57c20cb2ec5f2a01c9b21af9,images/val/fashion_57c20cb2ec5f2a01c9b21af9.jpg,pants,확실,
+26,fashion_2461675a693c8cb9bb64f89f,images/val/fashion_2461675a693c8cb9bb64f89f.jpg,skirt,애매,여러 벌 보임(이너 하의)
+27,fashion_c6a4d44d16e215a52c1ca764,images/val/fashion_c6a4d44d16e215a52c1ca764.jpg,판단 불가,,제품 상세 확대로 판단 불가
+28,fashion_c818fa193415d171c9f04fdd,images/val/fashion_c818fa193415d171c9f04fdd.jpg,top,애매,뒷모습만 보임
+29,fashion_4f6b71400d51cdd7c7b3e970,images/val/fashion_4f6b71400d51cdd7c7b3e970.jpg,dress,애매,옆모습만 보임
+30,fashion_d4fe4b64024a48d29bb9acfd,images/val/fashion_d4fe4b64024a48d29bb9acfd.jpg,top,확실,
+31,fashion_1b2ba6d8ea8a09550df207bf,images/val/fashion_1b2ba6d8ea8a09550df207bf.jpg,dress,확실,
+32,fashion_cd71e232c8b978dccd3dbc2f,images/val/fashion_cd71e232c8b978dccd3dbc2f.jpg,skirt,확실,
+33,fashion_1096baf00485c83c21711fe0,images/val/fashion_1096baf00485c83c21711fe0.jpg,top,확실,
+34,fashion_765f8a89db79a622750e20e3,images/val/fashion_765f8a89db79a622750e20e3.jpg,top,확실,여러 벌 보임(청바지)
+35,fashion_8a8cc1be2cef2e8d34f899c7,images/val/fashion_8a8cc1be2cef2e8d34f899c7.jpg,dress,애매,
+36,fashion_339c35182c9e43f749dfdb5b,images/val/fashion_339c35182c9e43f749dfdb5b.jpg,판단 불가,,사진이 어두워 판단 불가
+37,fashion_8861ce137b9d533bb6e2eda0,images/val/fashion_8861ce137b9d533bb6e2eda0.jpg,top,애매,상반신만 보임
+38,fashion_581563f6d6f7b553bc3b6075,images/val/fashion_581563f6d6f7b553bc3b6075.jpg,skirt,확실,여러 벌 보임(이너 하의)
+39,fashion_18bfc354b5215fc6a78aede9,images/val/fashion_18bfc354b5215fc6a78aede9.jpg,dress,애매,옆모습만 보임
+40,fashion_dd906245c7a8c0cd1058599d,images/val/fashion_dd906245c7a8c0cd1058599d.jpg,top,확실,
+41,fashion_4a5db479c53149c4139b201d,images/val/fashion_4a5db479c53149c4139b201d.jpg,top,확실,
+42,fashion_3ca1b0cc4e0c7834fb36fdae,images/val/fashion_3ca1b0cc4e0c7834fb36fdae.jpg,판단 불가,,원단 확대로 판단 불가
+43,fashion_f4241d7c6149f493c18f7e00,images/val/fashion_f4241d7c6149f493c18f7e00.jpg,jacket,확실,여러 벌 보임(검은 롱슬리브)
+44,fashion_47b3047f7124739ce687e5d2,images/val/fashion_47b3047f7124739ce687e5d2.jpg,jacket,애매,"여러 벌 보임(네이비 셔츠, 바지)"
+45,fashion_9c7c68da442c6581ced7f172,images/val/fashion_9c7c68da442c6581ced7f172.jpg,top,애매,제품 상세 확대로 애매
+46,fashion_28840fb203ef2258481b609d,images/val/fashion_28840fb203ef2258481b609d.jpg,jacket,애매,"여러 벌 보임(주황 상의, 검정 하의)"
+47,fashion_4703d5288ca36dbb8d7eac32,images/val/fashion_4703d5288ca36dbb8d7eac32.jpg,pants,확실,
+48,fashion_0a5f54ef6dfb9244501839e9,images/val/fashion_0a5f54ef6dfb9244501839e9.jpg,판단 불가,,원단 확대로 판단 불가
+49,fashion_35ea33c0495883f72d8f9af2,images/val/fashion_35ea33c0495883f72d8f9af2.jpg,top,확실,6번 사진과 동일
+50,fashion_65093153befea9223f28ccd1,images/val/fashion_65093153befea9223f28ccd1.jpg,skirt,애매,
+51,fashion_1a68b3282bb0ce2dfc41c057,images/val/fashion_1a68b3282bb0ce2dfc41c057.jpg,pants,애매,바지의 통이 넓어 애매
+52,fashion_f5ff2f65e92f2a05afb05abe,images/val/fashion_f5ff2f65e92f2a05afb05abe.jpg,dress,애매,상반신만 보임
+53,fashion_152ae76404aed1a197d7aad3,images/val/fashion_152ae76404aed1a197d7aad3.jpg,jacket,확실,17번 사진과 동일
+54,fashion_bfcadc4beb51a9ab3fc23d93,images/val/fashion_bfcadc4beb51a9ab3fc23d93.jpg,jacket,애매,"여러 벌 보임(패턴 셔츠, 가죽 하의)"
+55,fashion_5fdf72bf56eedf34024cd9e7,images/val/fashion_5fdf72bf56eedf34024cd9e7.jpg,skirt,애매,제품 상세 확대로 애매
+56,fashion_ebb25f0810769d030a8c16d5,images/val/fashion_ebb25f0810769d030a8c16d5.jpg,pants,애매,원단 확대로 판단 불가
+57,fashion_ffe674959fb884b2c6ef17e6,images/val/fashion_ffe674959fb884b2c6ef17e6.jpg,판단 불가,,하반신만 보여 판단 불가
+58,fashion_9cd81c676f34d26e0a91f86b,images/val/fashion_9cd81c676f34d26e0a91f86b.jpg,top,애매,제품 상세 확대로 애매
+59,fashion_7d92dbd2976ad680d4b660bb,images/val/fashion_7d92dbd2976ad680d4b660bb.jpg,여러 벌,,여러 벌 보임(초록색 털 자켓)
+60,fashion_980e3d2cdb8520ac326c6031,images/val/fashion_980e3d2cdb8520ac326c6031.jpg,top,애매,옆모습만 보임
+61,fashion_89c5946ddbd4091162573cbc,images/val/fashion_89c5946ddbd4091162573cbc.jpg,pants,확실,
+62,fashion_bcf24789b290d2781aa79569,images/val/fashion_bcf24789b290d2781aa79569.jpg,top,확실,
+63,fashion_fcb4a8dac5db08e8d78a6f76,images/val/fashion_fcb4a8dac5db08e8d78a6f76.jpg,판단 불가,,하반신만 보임
+64,fashion_2a90cb673dfe80b4b3a50946,images/val/fashion_2a90cb673dfe80b4b3a50946.jpg,jacket,애매,뒷모습만 보임
+65,fashion_d1598ef9253ea79e6cfb0127,images/val/fashion_d1598ef9253ea79e6cfb0127.jpg,판단 불가,,원단 확대로 판단 불가
+66,fashion_7358ee5db2e7b03a5998ef36,images/val/fashion_7358ee5db2e7b03a5998ef36.jpg,판단 불가,,여러 벌 보임(머플러)
+67,fashion_af3824ba9880af5ec1ee94e0,images/val/fashion_af3824ba9880af5ec1ee94e0.jpg,top,애매,
+68,fashion_903f908695b498d43d978b28,images/val/fashion_903f908695b498d43d978b28.jpg,dress,애매,35번 사진과 동일
+69,fashion_e232aaecc69fd9a370adab8d,images/val/fashion_e232aaecc69fd9a370adab8d.jpg,판단 불가,,"하반신만 보임, 57번 사진과 동일"
+70,fashion_a822cb46fa3448c1083c61bf,images/val/fashion_a822cb46fa3448c1083c61bf.jpg,pants,애매,제품 상세 확대로 애매
+71,fashion_51e088337716d3a087f439fa,images/val/fashion_51e088337716d3a087f439fa.jpg,dress,확실,
+72,fashion_f45405d56408cc4a59fd4724,images/val/fashion_f45405d56408cc4a59fd4724.jpg,skirt,확실,
+73,fashion_b255ed7ff6a1c92227b73d18,images/val/fashion_b255ed7ff6a1c92227b73d18.jpg,top,확실,
+74,fashion_bef60c7da0b337dcf42f6acb,images/val/fashion_bef60c7da0b337dcf42f6acb.jpg,top,확실,
+75,fashion_dd50d4677a5bbda118dfd38f,images/val/fashion_dd50d4677a5bbda118dfd38f.jpg,skirt,애매,
+76,fashion_633f76ef51e2384f34e2672d,images/val/fashion_633f76ef51e2384f34e2672d.jpg,top,애매,
+77,fashion_4d16e1e0b5ffa81ac29dd26a,images/val/fashion_4d16e1e0b5ffa81ac29dd26a.jpg,top,애매,22번 사진과 동일
+78,fashion_08011780ea6b7707f864d7d1,images/val/fashion_08011780ea6b7707f864d7d1.jpg,jacket,애매,"뒷모습만 보임, 44번 사진과 동일"
+79,fashion_9ae572ef778e6177f0c25dde,images/val/fashion_9ae572ef778e6177f0c25dde.jpg,pants,확실,바지 통이 넓어 애매
+80,fashion_4444c4b6768fa19264b34724,images/val/fashion_4444c4b6768fa19264b34724.jpg,top,애매,여러 벌 보임(검은 레깅스)
+81,fashion_083bb7f1177289492420e384,images/val/fashion_083bb7f1177289492420e384.jpg,top,확실,41번 사진과 동일
+82,fashion_46481bf280a3b58d63236fef,images/val/fashion_46481bf280a3b58d63236fef.jpg,skirt,애매,하반신만 보임
+83,fashion_ee328a85c1864dc00f237a45,images/val/fashion_ee328a85c1864dc00f237a45.jpg,pants,확실,
+84,fashion_d43d7b1f0ec68ebed92879fd,images/val/fashion_d43d7b1f0ec68ebed92879fd.jpg,skirt,확실,
+85,fashion_ed3940a65d182f6b6da284bf,images/val/fashion_ed3940a65d182f6b6da284bf.jpg,top,애매,상반신만 보임
+86,fashion_3e12798557b14283c38adab9,images/val/fashion_3e12798557b14283c38adab9.jpg,jacket,확실,
+87,fashion_b5172a78136066487cf63f42,images/val/fashion_b5172a78136066487cf63f42.jpg,top,애매,여러 벌 보임(청바지)
+88,fashion_d04f4237f01f26421c0f093a,images/val/fashion_d04f4237f01f26421c0f093a.jpg,jacket,확실,64번 사진과 동일
+89,fashion_2912e1a31095538dbdc86704,images/val/fashion_2912e1a31095538dbdc86704.jpg,pants,애매,바지 통이 넓어 애매
+90,fashion_98141bd62f30d68fcb4128c7,images/val/fashion_98141bd62f30d68fcb4128c7.jpg,jacket,애매,자켓 디테일이 안 보여 애매

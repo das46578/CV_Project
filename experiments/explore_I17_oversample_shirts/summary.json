@@ -1,0 +1,43 @@
+{
+  "run": "explore_I17_oversample_shirts",
+  "config": {
+    "model": "resnet18_transfer",
+    "pretrained_weights": "ResNet18_Weights.IMAGENET1K_V1",
+    "strategy": "full",
+    "optimizer": "adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "cosine",
+    "epochs": 15,
+    "early_stopping_patience": 5,
+    "batch_size": 64,
+    "input_size": 224,
+    "seed": 42,
+    "partial_view": 0.3,
+    "partial_min_keep": 0.7,
+    "tuning_change": "I3 + oversample ['shirts', 'blouses'] x2.0",
+    "oversample_subs": [
+      "shirts",
+      "blouses"
+    ],
+    "oversample_weight": 2.0
+  },
+  "best_epoch": 14,
+  "best_val_macro_f1": 0.9418741552720139,
+  "best_val_acc": 0.9419279907084785,
+  "epochs_run": 15,
+  "total_time_sec": 358.89721965789795,
+  "mean_epoch_time_sec": 23.81906468073527,
+  "total_params": 11179077,
+  "trainable_params": 11179077,
+  "environment": {
+    "python": "3.14.4",
+    "os": "Windows-11-10.0.26200-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "cuda_version": "12.8"
+  }
+}

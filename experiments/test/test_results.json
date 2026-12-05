@@ -1,0 +1,55 @@
+{
+  "evaluated_at": "2026-12-05 21:41:36",
+  "n_test": 2597,
+  "models": {
+    "final": {
+      "run": "improve_I3_partial_view_weak",
+      "name": "최종: improve_I3_partial_view_weak",
+      "model_type": "resnet18",
+      "checkpoints": [
+        "improve_I3_partial_view_weak"
+      ],
+      "test_macro_f1": 0.9415510567160255,
+      "test_accuracy": 0.9418559876780901,
+      "test_ece": 0.02616758746140548,
+      "val_macro_f1": 0.9475023963994961,
+      "test_sec": 13.025736093521118
+    },
+    "T1": {
+      "run": "transfer_T1_full",
+      "name": "Transfer 대표 (T1)",
+      "model_type": "resnet18",
+      "checkpoints": [
+        "transfer_T1_full"
+      ],
+      "test_macro_f1": 0.9471058019782731,
+      "test_accuracy": 0.9472468232576049,
+      "test_ece": 0.028491509972878304,
+      "val_macro_f1": 0.9463445910620756,
+      "test_sec": 11.950664758682251
+    },
+    "S2": {
+      "run": "scratch_S2_cosine",
+      "name": "Scratch 대표 (S2)",
+      "model_type": "resnet18",
+      "checkpoints": [
+        "scratch_S2_cosine"
+      ],
+      "test_macro_f1": 0.884305282624824,
+      "test_accuracy": 0.8848671544089334,
+      "test_ece": 0.06915657909089984,
+      "val_macro_f1": 0.8931800177241536,
+      "test_sec": 11.881961107254028
+    }
+  },
+  "environment": {
+    "python": "3.14.4",
+    "os": "Windows-11-10.0.26200-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "cuda_version": "12.8"
+  }
+}
