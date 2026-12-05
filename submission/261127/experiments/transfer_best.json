@@ -1,0 +1,5 @@
+{
+  "best_run": "transfer_T1_full",
+  "val_macro_f1": 0.9463445910620756,
+  "selected_by": "val_macro_f1"
+}
