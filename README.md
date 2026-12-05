@@ -1,4 +1,4 @@
-# 상품 이미지 의류 카테고리 분류 (ResNet18 Scratch vs Transfer Learning)
+# 상품 이미지 의류 카테고리 분류
 
 쇼핑몰 상품 사진을 원피스·재킷·바지·스커트·상의 5개 카테고리로 자동 분류하는 모델을 만들었습니다. 같은 ResNet18 구조로 처음부터 학습(Scratch)과 ImageNet 사전학습 Transfer Learning을 비교했고, Transfer(Full Fine-tuning)가 Test Macro F1 **0.9416**으로 Scratch(0.8843)보다 **+0.057** 높았습니다 (부트스트랩 95% 구간 +0.046 ~ +0.069). 학습 시간도 12.0분 → 6.0분으로 짧았습니다.
 
