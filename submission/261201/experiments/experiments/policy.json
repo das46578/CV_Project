@@ -1,0 +1,9 @@
+{
+  "model": "improve_I3_partial_view_weak",
+  "decided_on": "val",
+  "confidence_threshold": 0.992,
+  "confidence_target_accuracy": 0.99,
+  "conformal_alpha": 0.01,
+  "conformal_threshold": 0.006474507041275501,
+  "note": "확신도 보류: confidence >= threshold 이면 자동 분류. Conformal: prob >= threshold 인 클래스를 모두 후보로 (1등은 항상 포함)"
+}
